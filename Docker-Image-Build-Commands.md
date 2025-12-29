@@ -15,10 +15,10 @@ execute below command from root folder
 ----------------
 
  docker build --no-cache \
- --build-arg=FRAPPE_PATH=https://github.com/frappe/frappe \
- --build-arg=FRAPPE_BRANCH=version-15 \
+ --build-arg=FRAPPE_PATH=https://github.com/casavaventures/frappe \
+ --build-arg=FRAPPE_BRANCH=release \
  --build-arg=APPS_JSON_BASE64=$APPS_JSON_BASE64 \
- --tag=erp-ventures:1.0.01 \
+ --tag=erp-ventures:1.0.0 \
  --tag=erp-ventures:latest \
  --file=images/layered/Containerfile .
 
